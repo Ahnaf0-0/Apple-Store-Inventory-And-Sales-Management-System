@@ -2,8 +2,10 @@
 
 A Java Swing desktop application that simulates an Apple Store. Customers can register, log in and browse Apple products, and administrators can manage product information. All data is stored in text files using Java File I/O (no database).
 
-> **Course project:** OOP 1 (Java) Final Project, American International University-Bangladesh (AIUB)
-> **Build time:** 7 days
+> **Course project:** OOP 1 (Java) Final Project, American International University-Bangladesh (AIUB)  
+> **Instructor:** Mir Md. Kawsur  
+> **Goal:** apply what we learned in the course: classes and objects, inheritance, abstraction, encapsulation, polymorphism, interfaces, Swing GUI and File I/O  
+> **Build time:** 7 days  
 > **Status:** Prototype. The core flow works; some features are still unfinished (see [Project Status](#-project-status)).
 
 ## 📑 Table of Contents
