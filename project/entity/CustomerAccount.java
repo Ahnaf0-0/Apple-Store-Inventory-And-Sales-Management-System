@@ -1,4 +1,4 @@
-// package project.entity;
+package project.entity;
  import java.io.*;
 
 public class CustomerAccount{
